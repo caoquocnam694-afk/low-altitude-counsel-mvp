@@ -8,6 +8,7 @@ mvp-workbench/dist/
 # Local runtime artifacts
 tmp/
 .cache/
+.codex/
 output/
 mvp-workbench/output/
 
