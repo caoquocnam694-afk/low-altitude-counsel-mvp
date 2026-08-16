@@ -9,6 +9,7 @@ mvp-workbench/dist/
 tmp/
 .cache/
 .codex/
+openspec/
 output/
 mvp-workbench/output/
 
@@ -24,3 +25,6 @@ mvp-workbench/output/
 Thumbs.db
 *.log
 *.tsbuildinfo
+
+# Local agent/project planning notes
+agent.md
