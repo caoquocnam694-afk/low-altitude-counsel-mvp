@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+mvp-workbench/dist/
+
+# Local runtime artifacts
+tmp/
+.cache/
+output/
+mvp-workbench/output/
+
+# User-provided source materials kept out of public GitHub
+*.pdf
+
+# Environment files
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
